@@ -1,0 +1,21 @@
+{
+  "name": "池田和喜｜動画編集",
+  "short_name": "池田和喜",
+  "lang": "ja",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#201801",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
