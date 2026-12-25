@@ -986,3 +986,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .vwork__meta { margin-top: 8px; font-size: 13px; line-height: 1.9; }
 .vwork--empty { aspect-ratio: 9 / 16; border: 1.5px dashed currentColor; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; text-align: center; font-size: 14px; line-height: 1.9; opacity: 0.5; }
 @media (min-width: 768px) { .vworks { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; } }
+
+.vwork--wide .vwork__frame { aspect-ratio: 16 / 9; }
+@media (min-width: 768px) { .vworks--mix { grid-template-columns: minmax(0, 1fr) minmax(0, 2.3fr); align-items: start; } }
