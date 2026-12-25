@@ -988,6 +988,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (min-width: 768px) { .vworks { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; } }
 
 .vwork--wide .vwork__frame { aspect-ratio: 16 / 9; }
+@media (min-width: 768px) { .vworks--home { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } .vworks--home .vwork--wide { grid-column: 1 / -1; } }
+@media (min-width: 1024px) { .vworks--home { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2.2fr); } .vworks--home .vwork--wide { grid-column: auto; } }
 @media (min-width: 768px) {
   .vworks--mix { row-gap: 64px; align-items: start; }
   .vworks--mix .vwork--wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 40px; align-items: center; }
